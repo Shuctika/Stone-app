@@ -1,0 +1,63 @@
+
+# ==============================
+# .NET BACKEND
+# ==============================
+
+**/bin/
+**/obj/
+**/.vs/
+**/TestResults/
+*.user
+*.suo
+
+# ==============================
+# FRONTEND (React + Vite)
+# ==============================
+
+**/node_modules/
+**/dist/
+**/dist-ssr/
+*.local
+
+# ==============================
+# ENVIRONMENT VARIABLES
+# ==============================
+
+.env
+.env.*
+!.env.example
+
+# ==============================
+# DATABASE / GENERATED DATA
+# ==============================
+
+/data/*
+!/data/.gitkeep
+
+/backend/data/*
+!/backend/data/.gitkeep
+
+# ==============================
+# IDE
+# ==============================
+
+**/.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# ==============================
+# LOGS
+# ==============================
+
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==============================
+# OTHER
+# ==============================
+
+*.zip
+.DS_Store

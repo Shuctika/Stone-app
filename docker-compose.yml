@@ -1,0 +1,25 @@
+services:
+  api:
+    build: ./backend
+    user: root
+    ports:
+      - "5080:5080"
+    volumes:
+      - ./backend:/src
+      - sqlite_data:/data
+      - /src/CounterQuote.Api/bin
+      - /src/CounterQuote.Api/obj
+
+  web:
+    build: ./frontend
+    ports:
+      - "5173:5173"
+    environment:
+      API_PROXY_TARGET: http://api:5080
+    volumes:
+      - ./frontend/src:/app/src
+    depends_on:
+      - api
+
+volumes:
+  sqlite_data:
